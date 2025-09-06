@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3つの顔を持つカフェ - 古き良きジャズ喫茶、コワーキングスペース、夜にはジャズライブ</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <!-- ヘッダー -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <img src="images/logo.png" alt="カフェロゴ" class="logo">
+                </div>
+                <ul class="nav-menu" id="nav-menu">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link">ホーム</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#features" class="nav-link">特徴</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#pricing" class="nav-link">料金プラン</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link">お問い合わせ</a>
+                    </li>
+                </ul>
+                <div class="nav-toggle" id="nav-toggle">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ヒーローセクション -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">3つの顔を持つカフェ</h1>
+                <p class="hero-subtitle">古き良きジャズ喫茶、コワーキングスペース、夜にはジャズライブ</p>
+                <div class="hero-buttons">
+                    <a href="#features" class="btn btn-primary">特徴を見る</a>
+                    <a href="#contact" class="btn btn-secondary">お問い合わせ</a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-bg">
+            <div class="bg-image-1"></div>
+            <div class="bg-image-2"></div>
+            <div class="bg-image-3"></div>
+            <div class="bg-image-4"></div>
+        </div>
+    </section>
+
+    <!-- 特徴セクション -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">カフェの特徴</h2>
+            <div class="features-grid">
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-image">
+                        <img src="images/cafe_lp_02.jpg" alt="古き良きジャズ喫茶">
+                        <img src="images/cafe_lp_03.jpg" alt="ジャズ喫茶の雰囲気" class="feature-image-overlay">
+                    </div>
+                    <div class="feature-content">
+                        <div class="feature-icon">
+                            <i class="fas fa-music"></i>
+                        </div>
+                        <h3 class="feature-title">古き良きジャズ喫茶</h3>
+                        <p class="feature-description">
+                            クラシックなジャズが流れる落ち着いた空間で、ゆったりとした時間をお過ごしください。
+                            厳選されたコーヒーと共に、至福のひとときを。
+                        </p>
+                    </div>
+                </div>
+
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-image">
+                        <img src="images/cafe_lp_01.jpg" alt="コワーキングスペース">
+                    </div>
+                    <div class="feature-content">
+                        <div class="feature-icon">
+                            <i class="fas fa-laptop"></i>
+                        </div>
+                        <h3 class="feature-title">コワーキングスペース</h3>
+                        <p class="feature-description">
+                            快適なWi-Fi環境と静寂な空間で、集中して作業ができます。
+                            リモートワークや勉強に最適な環境をご提供します。
+                        </p>
+                    </div>
+                </div>
+
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-image">
+                        <img src="images/cafe_lp_04.jpg" alt="ジャズライブ">
+                    </div>
+                    <div class="feature-content">
+                        <div class="feature-icon">
+                            <i class="fas fa-microphone"></i>
+                        </div>
+                        <h3 class="feature-title">夜にはジャズライブ</h3>
+                        <p class="feature-description">
+                            夜になると、プロのミュージシャンによる生のジャズライブをお楽しみいただけます。
+                            特別な夜を演出する音楽と共に。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 料金プランセクション -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <h2 class="section-title">料金プラン</h2>
+            <div class="pricing-grid">
+                <div class="pricing-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="pricing-header">
+                        <h3 class="pricing-title">シンプルプラン</h3>
+                        <div class="pricing-price">
+                            <span class="price">500</span>
+                            <span class="currency">円</span>
+                            <span class="period">から</span>
+                        </div>
+                    </div>
+                    <div class="pricing-features">
+                        <ul>
+                            <li><i class="fas fa-check"></i> ワンドリンク制</li>
+                            <li><i class="fas fa-check"></i> 店内利用自由</li>
+                            <li><i class="fas fa-check"></i> Wi-Fi完備</li>
+                        </ul>
+                    </div>
+                    <a href="#contact" class="btn btn-outline">プランを選ぶ</a>
+                </div>
+
+                <div class="pricing-card featured" data-aos="fade-up" data-aos-delay="200">
+                    <div class="pricing-badge">人気</div>
+                    <div class="pricing-header">
+                        <h3 class="pricing-title">コワーキングプラン</h3>
+                        <div class="pricing-price">
+                            <span class="price">1,000</span>
+                            <span class="currency">円</span>
+                            <span class="period">/時間</span>
+                        </div>
+                    </div>
+                    <div class="pricing-features">
+                        <ul>
+                            <li><i class="fas fa-check"></i> 1時間利用</li>
+                            <li><i class="fas fa-check"></i> ドリンク1杯付き</li>
+                            <li><i class="fas fa-check"></i> 電源完備</li>
+                            <li><i class="fas fa-check"></i> 静寂な環境</li>
+                        </ul>
+                    </div>
+                    <a href="#contact" class="btn btn-primary">プランを選ぶ</a>
+                </div>
+
+                <div class="pricing-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="pricing-header">
+                        <h3 class="pricing-title">ジャズライブプラン</h3>
+                        <div class="pricing-price">
+                            <span class="price">3,300</span>
+                            <span class="currency">円</span>
+                            <span class="period">から</span>
+                        </div>
+                    </div>
+                    <div class="pricing-features">
+                        <ul>
+                            <li><i class="fas fa-check"></i> 鑑賞チケット</li>
+                            <li><i class="fas fa-check"></i> ドリンク1杯付き</li>
+                            <li><i class="fas fa-check"></i> 特別席オプション</li>
+                        </ul>
+                    </div>
+                    <a href="#contact" class="btn btn-outline">プランを選ぶ</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- お問い合わせセクション -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">お問い合わせ</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>住所</h4>
+                            <p>東京都渋谷区恵比寿1-2-3</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>電話番号</h4>
+                            <p>03-1234-5678</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>メール</h4>
+                            <p>info@cafe-jazz.com</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="お名前" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="メールアドレス" required>
+                    </div>
+                    <div class="form-group">
+                        <select id="plan" name="plan" required>
+                            <option value="">プランを選択してください</option>
+                            <option value="simple">シンプルプラン</option>
+                            <option value="coworking">コワーキングプラン</option>
+                            <option value="jazz">ジャズライブプラン</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="メッセージ" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">送信する</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="images/logo.png" alt="カフェロゴ" class="logo">
+                </div>
+                <div class="footer-links">
+                    <a href="#home">ホーム</a>
+                    <a href="#features">特徴</a>
+                    <a href="#pricing">料金プラン</a>
+                    <a href="#contact">お問い合わせ</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 3つの顔を持つカフェ. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- スクロールトップボタン -->
+    <button class="scroll-top" id="scroll-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- AOS Animation Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
